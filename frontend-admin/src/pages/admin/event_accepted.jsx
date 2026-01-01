@@ -15,7 +15,7 @@ const AcceptedPage = () => {
   // Fetch events when filter changes
   useEffect(() => {
     setLoading(true);
-    api.get(`/admin/events?status=${filter}`)
+    api.get(`/admin/events/?status=${filter}`)
       .then((res) => {
         // Make sure it's always an array
         setEvents(res.data?.events || []);
